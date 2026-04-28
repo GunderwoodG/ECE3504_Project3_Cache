@@ -1,0 +1,5 @@
+build/
+my_plan.txt
+*.exe
+*.o
+*.obj
